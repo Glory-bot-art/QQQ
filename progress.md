@@ -9,3 +9,4 @@ day2: trying to discover how to filter out date and time so that i can filter ou
 
 day 3 : still trying to figure out how to write the logic in function i am getting confued how to filter the events for today and tommrrow and also need a way to over come the problem of data as the forex factory only give data for this week and on weekends there will be a data miss match. 
 
+day 4 : made new thing know as app.py to make ui with streamlit to diplay impact of news or news status

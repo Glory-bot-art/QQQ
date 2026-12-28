@@ -1,13 +1,5 @@
-import requests
-from datetime import datetime,timedelta
+import streamlit as st
+from main import calendar
 
-#getting data with request and using j sonnnnn
-url ="https://nfs.faireconomy.media/ff_calendar_thisweek.json"
-response = requests.get(url)
-events: list[dict] = response.json()
-
-#writing logic for date
-today = datetime.today().date()
-tommrow = today+timedelta(days=1)
-
-#it time to loop through it 
+st.title ("Simple news showing")
+data = calendar()

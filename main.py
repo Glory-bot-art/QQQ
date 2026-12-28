@@ -34,4 +34,5 @@ def calendar()->dict[str,list[dict]]:
         "tomorrow":tomorrow_high
 
     }
-print(calendar())
+    if __name__ == "__main__":
+        print(calendar())
