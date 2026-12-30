@@ -10,3 +10,5 @@ day2: trying to discover how to filter out date and time so that i can filter ou
 day 3 : still trying to figure out how to write the logic in function i am getting confued how to filter the events for today and tommrrow and also need a way to over come the problem of data as the forex factory only give data for this week and on weekends there will be a data miss match. 
 
 day 4 : made new thing know as app.py to make ui with streamlit to diplay impact of news or news status
+
+day 5 : i though main.py was not giving an optimal output so i chekced and found out that in my for loop on line 18 i did not include line  20 to 27 which were main line in filtering news . I fixed a lot of bugs in main.py and wrote logic for filtering through json and i can call it initial product soon gonna make ui  

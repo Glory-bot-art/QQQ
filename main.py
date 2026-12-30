@@ -14,19 +14,22 @@ def calendar()->dict[str,list[dict]]:
     today_high = []
     tomorrow_high =[]
 
-
     for event in events:
-        if event.get("impact")!="High":
+        if event.get("impact") != "High":
             continue
-        
 
-    event_dt = datetime.fromisoformat(event["date"]).astimezone()
-    event_date = event_dt.date()
+        event_dt = datetime.fromisoformat(event["date"]).astimezone()
+        event_date = event_dt.date()
 
-    if event_date == today:
-        today_high.append(event)
-    elif event_date ==tomorrow:
-        tomorrow_high.append(event)
+        clean_event = {
+            "title": event["title"],
+            "time": event_dt.strftime("%d %b, %I:%M %p"),
+        }
+
+        if event_date == today:
+            today_high.append(clean_event)
+        elif event_date == tomorrow:
+            tomorrow_high.append(clean_event)
 
 
     return{
@@ -34,5 +37,5 @@ def calendar()->dict[str,list[dict]]:
         "tomorrow":tomorrow_high
 
     }
-    if __name__ == "__main__":
-        print(calendar())
+if __name__ == "__main__":
+    print(calendar())
