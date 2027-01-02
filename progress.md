@@ -18,3 +18,5 @@ day 6 : wrote the code for ui obviously with streamlit . we can call this initia
 day 7 : here we go again we now have to find a way to get market data like candle and price data and make some thing that shows market is trending and volume is good to get some pree market info.
  i am thinking of pull data and performing operaion on market data with pandas 
  logic for market mood will be written in finace.py 
+
+ day 8 : we did initiate finance.py we see wrote few lines in finance.py 
